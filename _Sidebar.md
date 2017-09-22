@@ -20,6 +20,7 @@ Info related to the player and enemies present in the game.
 Info related to the structure of the scenes in the game.
 
 ## In Levels
-- [zPositions](zPositions)
+
+[zPositions](zPositions)
 
 ## World Map
