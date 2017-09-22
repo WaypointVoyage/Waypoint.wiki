@@ -1,6 +1,6 @@
 # zPositions
 
-The zPositions below are the major delimiters used when structuring the scenes. When adding elements into a scene it is important to put them at a proper z-position.
+The zPositions below are the major delimiters used when structuring the level scenes. When adding elements into a scene it is important to put them at a proper z-position.
 
 ---
 
