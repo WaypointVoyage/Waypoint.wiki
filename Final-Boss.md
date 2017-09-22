@@ -37,4 +37,4 @@
 # Wave 7: treasure!
 - once the player gets close to the chest, the chest bursts open
 - the player has 60 seconds to collect as much as possible
-- the wave ends
+- the wave ends and a congrats message appears
