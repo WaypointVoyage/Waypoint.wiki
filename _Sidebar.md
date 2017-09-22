@@ -22,5 +22,6 @@ Info related to the structure of the scenes in the game.
 ## In Levels
 
 [zPositions](zPositions)
+[Final Boss](Final-Boss)
 
 ## World Map
