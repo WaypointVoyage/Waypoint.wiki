@@ -14,7 +14,10 @@ Info related to the player and enemies present in the game.
 [Ship Statistics](Ship-Statistics)
 
 ## Movement
+
 ## Brains
+
+[AI in Waypoint](Waypoint-AI)
 
 ----
 
