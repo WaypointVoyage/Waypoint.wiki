@@ -32,3 +32,6 @@ This is an array of brains with the following properties:
 - offense: the name of the WPTBrainState subclass that defines the Offense state. Optional.
 - flee: the name of the WPTBrainState subclass that defines the Flee state. Optional.
 
+# Debugging
+
+In WPTConfig, setting the 'showBrainRadii' flag to true will render circles that represent the 4 cutoff distances around each enemy. 
