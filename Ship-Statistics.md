@@ -16,5 +16,9 @@ Each stat has a base value that is multiplied by a scale that is clamped between
 | fireRate | 2.0 | 0.2 | 10.0 | How quickly the ship can fire cannons |
 | itemRadius | 250.0 | 1.0 | 100.0 | The distance from an item before it starts moving towards the ship to be collected |
 
-* All values shown at the time of writing this. Check [WPTShip.swift](https://github.com/axis7818/Waypoint/blob/master/Waypoint/WPTShip.swift for actual values *
+_All values shown at the time of writing this. Check [WPTShip.swift](https://github.com/axis7818/Waypoint/blob/master/Waypoint/WPTShip.swift) for actual values_
+
+## Testing Statistics
+
+Currently, when WPTConfig's testing flag is true, two special ships will be selectable when starting a game. One has all stats set to the minimum possible value, and the other has max stats.
 
