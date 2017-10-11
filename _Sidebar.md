@@ -11,6 +11,8 @@ Info related to the various assets in the game
 Info related to the player and enemies present in the game.
 
 ## Stats
+[Ship Statistics](Ship-Statistics)
+
 ## Movement
 ## Brains
 
