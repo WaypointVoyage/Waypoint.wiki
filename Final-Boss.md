@@ -4,10 +4,11 @@
 - once the player gets close to the island, the wave ends
 
 # Wave 2: Kraken Takes the Chest
-- an "animation" plays where the kraken's tentacles grab the chest and drag it into the water
 - set the player to be anchored
-- if the player touches the tentacles, the player gets damaged
+- disable player control
+- an "animation" plays where the kraken's tentacles grab the chest and drag it into the water
 - wave ends when chest is underwater
+- player regains control
 
 # Wave 3: tentacles attack
 - one at a time, tentacles will attack the player. an attack consists of:
